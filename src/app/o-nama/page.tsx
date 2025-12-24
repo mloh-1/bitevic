@@ -16,33 +16,81 @@ import {
 
 const timeline = [
   {
+    year: '2005',
+    title: 'Svetsko Kadetsko Prvenstvo',
+    description: 'Bronzana medalja, kategorija -76kg, Limasol, Kipar',
+    type: 'bronze',
+  },
+  {
     year: '2006',
     title: 'Evropski Kadetski Sampion',
-    description: 'Kategorija -76kg, Podgorica',
+    description: 'Zlatna medalja, kategorija -76kg, Podgorica',
     type: 'gold',
+  },
+  {
+    year: '2008',
+    title: 'Evropsko Seniorsko Prvenstvo',
+    description: 'Srebrna medalja, kategorija -80kg, Talin, Estonija',
+    type: 'silver',
   },
   {
     year: '2010',
     title: 'Svetski Sampion',
-    description: 'Pojedinacno (-84kg) i ekipno, Beograd',
+    description: 'Dvostruko zlato - pojedinacno (-84kg) i ekipno, Beograd',
     type: 'gold',
+  },
+  {
+    year: '2010',
+    title: 'Svetsko Prvenstvo Tokio',
+    description: 'Srebrna medalja ekipno, Japan',
+    type: 'silver',
   },
   {
     year: '2011',
     title: 'Evropski Sampion',
-    description: 'Kategorija -84kg, Cirih',
+    description: 'Zlatna medalja, kategorija -84kg, Cirih, Svajcarska',
     type: 'gold',
+  },
+  {
+    year: '2012',
+    title: 'Evropsko Seniorsko Prvenstvo',
+    description: 'Bronzana medalja, kategorija -84kg, Tenerife, Spanija',
+    type: 'bronze',
+  },
+  {
+    year: '2013',
+    title: 'Karate1 Premier League Grand Final',
+    description: 'Srebrna medalja, kategorija +84kg, Salzburg',
+    type: 'silver',
+  },
+  {
+    year: '2014',
+    title: 'Karate1 Premier League Grand Final',
+    description: 'Srebrna medalja, kategorija +84kg, Salzburg',
+    type: 'silver',
   },
   {
     year: '2015',
     title: 'Evropski Sampion',
-    description: 'Kategorija +84kg, Istanbul',
+    description: 'Zlatna medalja, kategorija +84kg, Istanbul, Turska',
     type: 'gold',
+  },
+  {
+    year: '2016',
+    title: 'Karate1 Premier League Salzburg',
+    description: 'Zlatna medalja, kategorija +84kg',
+    type: 'gold',
+  },
+  {
+    year: '2017',
+    title: 'Evropsko Seniorsko Prvenstvo',
+    description: 'Bronzana medalja, kategorija +84kg, Kocaeli, Turska',
+    type: 'bronze',
   },
   {
     year: '2018',
     title: 'Mediteranske Igre',
-    description: 'Bronzana medalja, Tarragona',
+    description: 'Bronzana medalja, kategorija +84kg, Tarragona, Spanija',
     type: 'bronze',
   },
 ];
